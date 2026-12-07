@@ -1,0 +1,25 @@
+@'
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+backend/venv/
+*.sqlite3
+
+# React
+node_modules/
+dist/
+
+# Environment variables
+.env
+.env.*
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+'@ | Set-Content -Encoding utf8 .gitignore
