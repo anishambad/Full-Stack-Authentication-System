@@ -22,4 +22,3 @@ dist/
 # OS
 .DS_Store
 Thumbs.db
-'@ | Set-Content -Encoding utf8 .gitignore
